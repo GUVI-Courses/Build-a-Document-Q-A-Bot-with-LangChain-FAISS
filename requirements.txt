@@ -1,0 +1,7 @@
+ langchain 
+ faiss-cpu 
+ openai 
+ PyPDF2 
+ pymupdf 
+ streamlit 
+ tiktoken
